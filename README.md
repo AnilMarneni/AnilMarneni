@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Anil Marneni
 
-### Final Year Computer Science Student • Software Engineer
+### Final Year B.Tech AI & Data Science Student • Software Engineer
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&center=true&vCenter=true&width=900&lines=Building+Scalable+Software;Backend+Development+%7C+Distributed+Systems;MERN+Stack+Developer;Open+Source+Contributor;Always+Learning+%26+Building"/>
 
@@ -53,7 +53,7 @@
 
 ```yaml
 Name: Anil Marneni
-Education: Final Year B.Tech CSE
+Education: Final Year B.Tech in Artificial Intelligence and Data Science (2027)
 Role: Aspiring Software Engineer
 
 Interests:
@@ -116,11 +116,11 @@ Currently:
 
 ### 🚀 CampusCompass
 
-AI-powered college discovery platform helping students compare and explore colleges through intelligent recommendations.
+College discovery and comparison platform for Indian institutions, with NIRF data ingestion, multi-factor search and side-by-side comparison.
 
 **Tech Stack**
 
-Next.js • TypeScript • PostgreSQL • Prisma • Gemini API
+Next.js • TypeScript • PostgreSQL • Prisma
 
 </td>
 
@@ -142,11 +142,11 @@ MERN • Docker • MongoDB
 
 ### 🔗 Distributed URL Shortener
 
-Production-inspired URL shortening service with Redis caching and asynchronous analytics processing.
+URL shortening service with Base62 encoding and cache-first Redis redirects.
 
 **Tech Stack**
 
-Node.js • Redis • BullMQ • Docker
+Java • Spring Boot • PostgreSQL • Redis • Docker
 
 </td>
 
@@ -189,7 +189,6 @@ MERN • FastAPI • Scikit-Learn
 </div>
 
 ```diff
-+ Google Summer of Code Contributor @ Rocket.Chat
 + Built Multiple Full Stack Products
 + Passionate About Backend Engineering
 + Active DSA Practitioner
